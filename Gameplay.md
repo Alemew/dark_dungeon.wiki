@@ -5,6 +5,7 @@ Cuando inicias el juego se abre un menú, en el cual te mueves con las flechas d
 ![](https://user-images.githubusercontent.com/59649239/148685415-39e8d3da-7d6e-4f5f-8af9-f5700cede6d1.PNG)
 
 Cuando seleccionas new game la consola te da la bienvenida a la mazmorra de la desesperación.
+Para mover al personaje debes usar las flechas.
 
 ![](https://user-images.githubusercontent.com/59649239/148685400-98d2dc05-2296-44e1-9156-fc14036bdeb7.PNG)
 
