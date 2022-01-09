@@ -23,7 +23,7 @@ Cuando peleas contra un enemigo ira apareciendo la información del combate en p
 
 Cuando matas a un enemigo o mueres tu aparece en signo de porcentaje en rojo indicando el cadaver, si eres tu el que muere saldrá un texto en rojo diciendo que has muerto.
 
-https://user-images.githubusercontent.com/59649239/148685453-8c744fe9-bed5-41e1-98b0-a69c1f179644.PNG
+![](https://user-images.githubusercontent.com/59649239/148685453-8c744fe9-bed5-41e1-98b0-a69c1f179644.PNG)
 
 La mazmorra tiene infinitos niveles para avanzar deberás encontrar la escalera, representada con ">", situarte encima de ella y pulsar el espacio para pasar al siguiente nivel, después de subir a tu vida actual se le sumara la mitad de tu vida total.
 
